@@ -103,7 +103,7 @@ export default function StudentForm() {
   <h2>{id ? "Edit" : "Tambah"} Siswa</h2>
 
   <div className="form-group">
-    <label htmlFor="nama">Nama</label>
+    <label htmlFor="nama">Nama Siswa</label>
     <input
       id="nama"
       name="nama"
